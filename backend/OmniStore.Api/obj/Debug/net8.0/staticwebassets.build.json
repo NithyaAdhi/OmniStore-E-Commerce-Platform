@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "jPgXVLn4C1HGdPpxG0dVWf8pEXkyz2f3LrAvg05l8K4=",
+  "Source": "OmniStore.Api",
+  "BasePath": "_content/OmniStore.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
